@@ -980,6 +980,13 @@
             "postTypes": [
                 "page"
             ]
+        },
+        {
+            "name": "page-with-title",
+            "title": "Page (With Title)",
+            "postTypes": [
+                "page"
+            ]
         }
     ]
 }
