@@ -3,6 +3,10 @@ Monomyth FSE is a minimal Full Site Editing (FSE) theme designed to work seamles
 
 ### Changelog 
 
+##### 1.0.5
+* Fixed: Let headings inherit their text color
+* Fixed: Make page templates full-width-capable 
+
 ##### 1.0.4
 * Improved: Added logo & screenshot
 * Improved: Protects against common username enumeration techniques:
