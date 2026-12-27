@@ -394,7 +394,7 @@ function monomyth_render_ae_content_layout_block($attributes, $content)
     }
 
     // Set current post in AE context
-    if ($post && function_exists('aw2_library::set')) {
+    if ($post && class_exists('aw2_library') && method_exists('aw2_library', 'set')) {
         \aw2_library::set('current_post', $post);
     }
 
