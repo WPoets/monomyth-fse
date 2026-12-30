@@ -4,7 +4,7 @@ Tags: full-site-editing, block-patterns, block-styles, custom-colors, custom-log
 Requires at least: 7.0
 Tested up to: 7.0
 Requires PHP: 7.4
-Stable tag: 1.0.5
+Stable tag: 1.0.6
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -51,7 +51,7 @@ Add the Awesome Block to any template and configure:
 * 404 Error
 * Search Results
 * Blank (for custom pages)
-* Page (No Title)
+* Page (With Title)
 
 = Template Parts =
 
@@ -109,6 +109,11 @@ In the Awesome Block settings, use the "Parameters" field:
 These become available in your template as `[template.param1 /]`, etc.
 
 == Changelog ==
+
+= 1.0.6 =
+* Removed the Page (No Title) template. The default page already omits the title; use Page (With Title) when a title should appear.
+* Fixed single articles rendering empty because current_post was not set.
+* Fixed the 404 page to use the core 404-layout module.
 
 = 1.0.0 =
 * Initial release

@@ -955,13 +955,6 @@
             ]
         },
         {
-            "name": "page-no-title",
-            "title": "Page (No Title)",
-            "postTypes": [
-                "page"
-            ]
-        },
-        {
             "name": "page-with-title",
             "title": "Page (With Title)",
             "postTypes": [

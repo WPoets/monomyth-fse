@@ -3,6 +3,11 @@ Monomyth FSE is a minimal Full Site Editing (FSE) theme designed to work seamles
 
 ### Changelog 
 
+##### 1.0.6
+* Removed: Page (No Title) template. Default pages already omit the title; use Page (With Title) when a title should appear.
+* Fixed: Single articles render by setting current_post with method_exists
+* Fixed: 404 page uses the core 404-layout module
+
 ##### 1.0.5
 * Fixed: Let headings inherit their text color
 * Fixed: Make page templates full-width-capable 
